@@ -54,18 +54,18 @@ public class ViewNonAffiliatedEmployees extends BaseServlet {
 			return;
 		}
 		
-		/* Get affiliated employees */
+		/* Get non-affiliated employees */
 		String message = "Non-Affiliated Employees Information";
-		List<Employee> employeesAssociatedToDepartment = new ArrayList<Employee>();
+		List<Employee> employeesNotAssociatedToDepartment = new ArrayList<Employee>();
 		List<String> columnLabels = new ArrayList<String>();
 		this.employeeService
 			.listOfEmployeesNotAssociatedToDepartment(
 					columnLabels,
-					employeesAssociatedToDepartment
+					employeesNotAssociatedToDepartment
 		);
 		
 		request.setAttribute("tableHeader", columnLabels);
-		request.setAttribute("employeeList", employeesAssociatedToDepartment);
+		request.setAttribute("employeeList", employeesNotAssociatedToDepartment);
 		request.setAttribute("returnURL", request.getServletPath());
 		request.setAttribute("informationType", message);
 		request.getRequestDispatcher("WEB-INF/views/view-edit-employees.jsp").forward(request, response);			

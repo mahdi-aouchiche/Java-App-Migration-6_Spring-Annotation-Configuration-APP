@@ -22,7 +22,7 @@ public class ApplicationConfig {
     public DataSource dataSource() {
         DriverManagerDataSource dataSource = new DriverManagerDataSource();
         dataSource.setDriverClassName("com.mysql.cj.jdbc.Driver");
-        dataSource.setUrl("jdbc:mysql://localhost:3306/hibernate_db_Java_Annotation?createDatabaseIfNotExist=true");
+        dataSource.setUrl("jdbc:mysql://localhost:3306/spring_mvc_db?createDatabaseIfNotExist=true");
         dataSource.setUsername("root");
         dataSource.setPassword("3306");
         return dataSource;

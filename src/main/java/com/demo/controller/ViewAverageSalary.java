@@ -53,7 +53,7 @@ public class ViewAverageSalary extends BaseServlet {
 		double averageSalary = this.employeeService.getEmployeesAverageSalary();
 		
 		request.setAttribute("informationType", message);
-		request.setAttribute("averageSalary", averageSalary );
+		request.setAttribute("averageSalary", averageSalary);
 		request.getRequestDispatcher("WEB-INF/views/view-average-salary.jsp").forward(request, response);	
 	}
 }

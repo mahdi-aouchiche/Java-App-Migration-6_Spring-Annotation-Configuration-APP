@@ -62,7 +62,7 @@ public class DeleteAnEmployee extends BaseServlet {
 				if(this.employeeService.deleteEmployee(employeeId)) {
 					System.out.println("Delete Employee ID = " + employeeId + " Successful!");	
 				} else {
-					System.out.println("Delete employee id= " + employeeId + " Unsuccessful!");
+					System.out.println("Delete Employee ID = " + employeeId + " Unsuccessful!");
 				}
 			} catch (Exception e) {
 				System.out.println("Error Occured Deleting an Employee.");
@@ -118,7 +118,7 @@ public class DeleteAnEmployee extends BaseServlet {
 				message= "<p style='color:green; font-weight:bold; text-align: center'>" + 
 						  "Employee Deleted Successfully.</p>";
 			} else {
-				System.out.println("Delete employee id= " + employeeId + " Unsuccessful!");
+				System.out.println("Delete Employee ID= " + employeeId + " Unsuccessful!");
 				message = "<p style='color:orange; font-weight:bold; text-align: center'>" + 
 						  "Employee Not Deleted.</p>";
 			}
