@@ -49,7 +49,6 @@ public class Login extends BaseServlet {
 		String usernameString = request.getParameter("username");
 		String passwordString = request.getParameter("password");
 			
-		// TODO: Disable browser caching to avoid accessing 
 		// visited pages after logout using the back button.
 
 		if("Admin".equals(usernameString) && "123".equals(passwordString)) {
