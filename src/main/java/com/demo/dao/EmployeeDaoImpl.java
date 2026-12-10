@@ -68,7 +68,9 @@ public class EmployeeDaoImpl implements EmployeeDao {
     		
 		} catch (Exception e) {
 			employeeCount = 0;
-			transaction.rollback();
+			if(transaction != null) {
+				transaction.rollback();
+			}
 			System.out.println("Transaction is rolled back.");
 			e.printStackTrace();
 		}
@@ -102,7 +104,9 @@ public class EmployeeDaoImpl implements EmployeeDao {
 			isDeleted = true;
 		} catch (Exception e) {
 			isDeleted = false;
-			transaction.rollback();
+			if(transaction != null) {
+				transaction.rollback();
+			}
 			System.out.println("Transaction is rolled back.");
 		} 
 
@@ -142,7 +146,9 @@ public class EmployeeDaoImpl implements EmployeeDao {
 		} catch (javax.persistence.PersistenceException e) {
 			System.out.println("Employee Exists Already.");
 		} catch (Exception e) {
-			transaction.rollback();
+			if(transaction != null) {
+				transaction.rollback();
+			}
 			System.out.println("Transaction is rolled back.");
 			e.printStackTrace();
 		} 
@@ -263,7 +269,9 @@ public class EmployeeDaoImpl implements EmployeeDao {
         	transaction.commit();
 		} catch (Exception e) {
 			result = 0;
-			transaction.rollback();
+			if(transaction != null) {
+				transaction.rollback();
+			}
 			System.out.println("Transaction is rolled back.");
 			e.printStackTrace();
 			
